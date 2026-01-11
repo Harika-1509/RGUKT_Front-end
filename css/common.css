@@ -1,0 +1,155 @@
+/*padding classes*/
+@media screen and (max-width: 991px) {
+  .paddingTopMobile-ten {
+    padding-top: 10px !important;
+  }
+  .paddingTopMobile-twenty {
+    padding-top: 20px !important;
+  }
+  .paddingTopMobile-thirty {
+    padding-top: 30px !important;
+  }
+  .paddingTopMobile-fourty {
+    padding-top: 40px !important;
+  }
+  .paddingTopMobile-fifty {
+    padding-top: 50px !important;
+  }
+  .paddingBottomMobile-ten {
+    padding-bottom: 10px !important;
+  }
+  .paddingBottomMobile-twenty {
+    padding-bottom: 20px !important;
+  }
+  .paddingBottomMobile-thirty {
+    padding-bottom: 30px !important;
+  }
+  .paddingBottomMobile-fourty {
+    padding-bottom: 40px !important;
+  }
+  .paddingBottomMobile-fifty {
+    padding-bottom: 50px !important;
+  }
+}
+@media screen and (min-width: 992px) {
+  .paddingTopDesktop-ten {
+    padding-top: 10px !important;
+  }
+  .paddingTopDesktop-twenty {
+    padding-top: 20px !important;
+  }
+  .paddingTopDesktop-thirty {
+    padding-top: 30px !important;
+  }
+  .paddingTopDesktop-fourtry {
+    padding-top: 40px !important;
+  }
+  .paddingTopDesktop-fifty {
+    padding-top: 50px !important;
+  }
+  .paddingTopDesktop-sixty {
+    padding-top: 6cqw !important;
+  }
+  .paddingTopDesktop-seventy {
+    padding-top: 70px !important;
+  }
+  .paddingTopDesktop-eighty {
+    padding-top: 80px !important;
+  }
+  .paddingTopDesktop-ninty {
+    padding-top: 90px !important;
+  }
+  .paddingTopDesktop-hundred {
+    padding-top: 100px !important;
+  }
+  .paddingBottomDesktop-ten {
+    padding-bottom: 10px !important;
+  }
+  .paddingBottomDesktop-twenty {
+    padding-bottom: 20px !important;
+  }
+  .paddingBottomDesktop-thirty {
+    padding-bottom: 30px !important;
+  }
+  .paddingBottomDesktop-fourtry {
+    padding-bottom: 40px !important;
+  }
+  .paddingBottomDesktop-fifty {
+    padding-bottom: 50px !important;
+  }
+  .paddingBottomDesktop-sixty {
+    padding-bottom: 6cqw !important;
+  }
+  .paddingBottomDesktop-seventy {
+    padding-bottom: 70px !important;
+  }
+  .paddingBottomDesktop-eighty {
+    padding-bottom: 80px !important;
+  }
+  .paddingBottomDesktop-ninty {
+    padding-bottom: 90px !important;
+  }
+  .paddingBottomDesktop-hundred {
+    padding-bottom: 100px !important;
+  }
+}
+/* featured courses styles */
+.single-course {
+  width: 100%;
+  height: 100%;
+  background: var(--clr-white);
+  box-shadow: var(--box-shadow-light);
+  border-radius: var(--radius);
+  transition: var(--transition);
+}
+.single-course:hover {
+  transform: translateY(-2px) scale(1.002);
+  box-shadow: var(--box-shadow-dark);
+}
+.single-course .img-container {
+  aspect-ratio: 355/250;
+  overflow: hidden;
+}
+.single-course img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-top-left-radius: var(--radius);
+  border-top-right-radius: var(--radius);
+  transition: var(--transition);
+}
+.single-course .course-title p {
+  font-size: 22px;
+  text-transform: capitalize;
+  text-align: center;
+  font-weight: bold;
+  color: var(--clr-primary);
+  padding-left: 10px;
+  padding-right: 10px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+@media screen and (min-width: 992px) {
+  .single-course .img-container {
+    aspect-ratio: 396/300;
+  }
+  .single-course:hover img {
+    transform: scale(1.05) rotateZ(2deg);
+  }
+}
+/*layout classes*/
+.four-column-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+}
+@media screen and (min-width: 769px) {
+  .four-column-layout {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media screen and (min-width: 992px) {
+  .four-column-layout {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
